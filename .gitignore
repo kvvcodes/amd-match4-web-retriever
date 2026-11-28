@@ -1,0 +1,13 @@
+# Secrets and environment variables
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Streamlit local state
+.streamlit/secrets.toml

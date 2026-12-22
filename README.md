@@ -2,6 +2,10 @@
 
 A Streamlit web application that fetches a target webpage, extracts relevant readable chunks, and uses Google's Gemini models via the official `google-genai` SDK to answer questions strictly grounded in the retrieved page content.
 
+<img width="1871" height="1081" alt="Screenshot 2026-11-28 150703" src="https://github.com/user-attachments/assets/8a7abafb-88ba-4d02-9e69-32e8d832e465" />
+
+
+
 ## Architecture & Features
 
 - **Targeted Content Extraction:** Fetches pages via `requests` with a browser `User-Agent` header and `15s` timeout, strips `script`, `style`, `nav`, `header`, `footer`, and `aside` tags with `BeautifulSoup`, and prioritizes `<main>` or `<article>` content when present.
